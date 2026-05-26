@@ -1,0 +1,6 @@
+{
+  "name": "Meu Labs Checklist",
+  "description": "Attractive, mobile-friendly session checklist app for Meu Labs STEM instructors, with secure local persistence and administrative views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
